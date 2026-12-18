@@ -8,7 +8,7 @@
   --heading: #353430;
   --highlight: #353430;
   --hover: rgb(50 49 45 / 0.4);
-  --shadow: #ff8dcb;
+  --shadow: #ff0070;
   --rec: none;
 }
 
@@ -22,7 +22,7 @@
     --heading: #353430;
     --highlight: #353430;
     --hover: rgb(50 49 45 / 0.4);
-    --shadow: #ff8dcb;
+    --shadow: #ff0070;
     --rec: none;
   }
 }
