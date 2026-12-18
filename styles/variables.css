@@ -1,4 +1,20 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root {
+  --font: 'IBM Plex Mono', monospace;
+  --space: 10px;
+  --background: #000028;
+  --cover: url('../images/cover-image-dark.png');
+  --accent: #ff0070;
+  --title: #db00ff;
+  --text: #f1b2ce;
+  --heading: #ff0070;
+  --highlight: #000028;
+  --hover: rgb(255 0 112 / 0.4);
+  --shadow: #ff0070;
+  --rec: block;
+}
+
+@media (width >= 768px) {
+  :root {
+    --space: 20px;
+  }
+}
